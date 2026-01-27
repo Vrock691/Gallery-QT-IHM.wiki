@@ -3,7 +3,6 @@
 ## Vues
 - MainWindow
   - Responsable de l'élément actuellement sélectionné.
-  - `onSelectedChange` : event invoqué quand l'élément sélectionné est modifié.
 - Gallery
   - Responsable d'appeler le service d'indexation des fichiers.
   - Contient la collection avec toutes les images.
