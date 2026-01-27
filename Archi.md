@@ -8,7 +8,7 @@
   - Contient la collection avec toutes les images.
   - `onRequestSelect` : event qui fournit l'image sélectionnée.
   - `onRequestOpen` : event qui fournit l'image ouverte.
-  - `setSelected(imageModel)`
+  - `setSelected(ImageModel)`
   - `refreshModel()`
 - Inspector
   - `onModelChanged` : event invoqué quand le modèle de l'élément sélectionné est modifié.
@@ -17,7 +17,7 @@
   - `onRequestForward`
   - `onRequestBackward`
   - `onModelChanged`
-  - `setSelected(imageModel)`
+  - `setSelected(ImageModel)`
   - `refreshModel()`
 
 ## Widgets simples
