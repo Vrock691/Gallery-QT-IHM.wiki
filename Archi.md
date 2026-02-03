@@ -119,3 +119,27 @@ L'OverlayContainer fournis plusieurs ancrages :
 - Bottom-center
 
 Un overlay contient uniquement une icône.
+
+# QTabWidget
+Il est possible d'ajouter dynamiquement des tab avec le code :
+```cpp
+MainWindow::MainWindow(QWidget *parent) :
+    QMainWindow(parent),
+    ui(new Ui::MainWindow)
+{
+    ui->setupUi(this);
+    MyTabPage *myNewTab = new MyTabPage;
+    ui-> myTabWidget ->removeTab(0);
+    ui-> myTabWidget ->addTab(myNewTab, tr("name"))
+    myNewTab->functionDeclaredInMyTabPage (); //access parameters of myNewTab
+}
+```
+Source : StackOverFlow
+
+Pour supprimer
+[removeTab](https://doc.qt.io/qt-6/qtabwidget.html#removeTab)
+
+Lien vers la doc : [Qt doc](https://doc.qt.io/qt-6/qtabwidget.html)
+
+# Sérialisation en C++
+https://www.geeksforgeeks.org/cpp/serialize-and-deserialize-an-object-in-cpp/
