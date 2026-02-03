@@ -1,29 +1,85 @@
 # Fils d'exécution
 
-- Lancement de l'application
-  - Affichage de `mainwindow` avec la galerie activé.
-  - Indexation des fichiers (*faire un cache ?*).
+> - (*Fonctionnalité en considération ?*)
+> - Fonctionnalité prévue
+> - [ ] Fonctionnalité à faire
+> - [x] Fonctionnalité implémentée
+
+## `MainWindow`
+- [ ] Lancement de l'application
+  - [ ] Instancie les services.
+  - [ ] `IndexationService.indexFiles()`
+  - `SerialisationService.deserializeImageModels()`
+  - `SerialisationService.deserializeTabModels()`
+  - Union des imageModels, en gardant ceux de l'indexation uniquement s'ils n'apparaissent pas parmi ceux de la déserialisation.
+  - [ ] Ajoute un onglet vide s'il n'y en a pas.
+  - [ ] Affiche la galerie.
+  - [ ] Affiche l'inspecteur.
+  - [ ] Initialisation du `imageModel` sélectionné : `_selected = nullptr`.
+
+## `Gallery`
+- Constructeur `Gallery(vector<ImageModel>, vector<TabModel>)`
   - (*Affichage du progès de l'indexation ?*).
-  - Récupération des fichiers modèles sérialisés.
+  - Ajout des onglets.
+  - [ ] `Gallery.openTab(0)`.
+
+- [ ] `onRequestSelect` args: `(ImageModel imageModel)`
+  - [ ] `MainWindow` : Met à jour `_selected`.
+  - [ ] `MainWindow` : `Gallery.setSlected(ImageModel imageModel)`.
+  - [ ] `MainWindow` : `Inspector.setSlected(ImageModel imageModel)`.
+
+- `onRequestOpen`
+  - ...
+
+- [ ] `refreshModel()`
+  - [ ] `Gallery.openTab(currentTabId)`
+
+- [ ] `openTab(tabId)` (private)
+  - [ ] *temp : affiche toutes les images, sans ordre particulier.*
+  - Reset des `imageCell` présentes (uniquement si besoin).
+  - Création de la liste d'`ImageModel` selon les règles de l'onglet.
   - Affichage des `imageCell`.
-- `GalleryView.onRequestSelect`
+
+## `Inspector`
+- [ ] `setSlected(ImageModel)`
+  - [ ] Affiche les informations du modèle.
+
+- [ ] `onModelChanged`
+  - [ ] `MainWindow` : `Gallery.refreshModel()`
+  - [ ] `MainWindow` : `SerialisationService.serializeImageModel(imageModel)`
+
+## `ImageViewer`
+- `onRequestForward`
   - ...
-- `GalleryView.onRequestOpen`
+
+- `onRequestBackward`
   - ...
-- `GalleryView.openTab(Tab)` (private)
-  - ...
-- `Inspector.setSlected(ImageModel)`
-  - Affiche les informations du modèle
-- `ImageViewer.onRequestForward`
-  - ...
-- `ImageViewer.onRequestBackward`
-  - ...
-- `ImageViewer.setSelected(ImageModel)`
+
+- `setSelected(ImageModel)`
   - Affichage de l'image
 
-```mermaid
+## `SerialisationService`
+- [ ] `serializeImageModel(ImageModel imageModel)`
+  - [ ] Serialisation de la classe.
 
-```
+- `serializeTabModel(TabModel tabModel)`
+  - ...
+
+- `deserializeImageModels()`
+  - ...
+
+- `deserializeTabModels()`
+  - ...
+
+## `IndexationService`
+- [ ] `indexFiles(string path)`
+  - [ ] Récupère récursivement toutes les images dans le dossier `path`.
+  - (*faire un cache ?*).
+  - [ ] Retourne des modèles pour ces images.
+
+# Services
+
+Les services sont instanciés par `MainWindow` et ils y restent.
 
 # Widgets
 
