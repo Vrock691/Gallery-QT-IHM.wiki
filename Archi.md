@@ -139,7 +139,14 @@ Source : StackOverFlow
 Pour supprimer
 [removeTab](https://doc.qt.io/qt-6/qtabwidget.html#removeTab)
 
-Lien vers la doc : [Qt doc](https://doc.qt.io/qt-6/qtabwidget.html)
+Lien vers la doc : [QTabWidget](https://doc.qt.io/qt-6/qtabwidget.html)
 
 # Sérialisation en C++
-https://www.geeksforgeeks.org/cpp/serialize-and-deserialize-an-object-in-cpp/
+Il est possible d'en faire (voir exemple d'utilisation sur le lien)
+[Exemple de sérialisation](https://www.geeksforgeeks.org/cpp/serialize-and-deserialize-an-object-in-cpp/)
+
+# QComboBox
+On peut utiliser les propriétés existant pour les personnaliser à notre guise : ajouter des items à partir d'une liste.  
+
+Lien vers la doc : 
+[QComboBox](https://doc.qt.io/qt-6/qcombobox.html)
