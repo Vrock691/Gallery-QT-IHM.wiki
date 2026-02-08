@@ -48,6 +48,9 @@
   - [ ] `MainWindow` : `Gallery.refreshModel()`
   - [ ] `MainWindow` : `SerialisationService.serializeImageModel(imageModel)`
 
+- [ ] `refreshModel()`
+  - [ ] Actualise les informations du modèle.
+
 ## `ImageViewer`
 - `onRequestForward`
   - ...
