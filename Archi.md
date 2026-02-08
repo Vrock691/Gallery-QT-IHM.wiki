@@ -141,6 +141,10 @@ Pour supprimer
 
 Lien vers la doc : [QTabWidget](https://doc.qt.io/qt-6/qtabwidget.html)
 
+# TabModel
+
+Système de filtrage avec IFilter et IOrderer. Tout les deux implémentent respectivement une méthode isAcceptable() et compare()  
+
 # Sérialisation en C++
 Il est possible d'en faire (voir exemple d'utilisation sur le lien)
 [Exemple de sérialisation](https://www.geeksforgeeks.org/cpp/serialize-and-deserialize-an-object-in-cpp/)
