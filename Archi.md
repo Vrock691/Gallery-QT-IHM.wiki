@@ -37,11 +37,14 @@
 - [x] `openTab(tabId)` (private)
   - [x] *temp : affiche toutes les images, sans ordre particulier.*
   - Reset des `imageCell` présentes (uniquement si besoin).
-  - Création de la liste d'`ImageModel` selon les règles de l'onglet.
+  - Création de la liste d'`ImageModel` selon les règles de l'onglet (on demande à TabManager de retourner les images filtrées et triées, en lui passant la liste de toutes les images).
   - Affichage des `imageCell`.
 
+- [ ] `setSelected(imageModel)`
+  - [ ] Mettre le style selected sur l'imageCell correspondante.
+
 ## `Inspector`
-- [x] `setSlected(ImageModel)`
+- [x] `setSelected(ImageModel)`
   - [x] Affiche les informations du modèle.
 
 - [ ] `onModelChanged`
@@ -78,7 +81,6 @@
 ## `IndexationService`
 - [x] `indexFiles(string path)`
   - [x] Récupère récursivement toutes les images dans le dossier `path`.
-  - (*faire un cache ?*).
   - [x] Retourne des modèles pour ces images.
 
 # Services
