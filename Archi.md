@@ -7,12 +7,12 @@
 
 ## `MainWindow`
 - [ ] Lancement de l'application
-  - [ ] `IndexationService.indexFiles()`
+  - [x] `IndexationService.indexFiles()`
   - [ ] `SerialisationService.deserializeImageModels()`
   - [ ] Union des imageModels, en gardant ceux de l'indexation uniquement s'ils n'apparaissent pas parmi ceux de la déserialisation.
   - [ ] Affiche la galerie.
   - [x] Affiche l'inspecteur.
-  - [ ] Initialisation du `imageModel` sélectionné : `_selected = nullptr`.
+  - [x] Initialisation du `imageModel` sélectionné : `_selected = nullptr`.
 
 ## `Gallery`
 - Constructeur `Gallery(vector<ImageModel>, vector<TabModel>)`
