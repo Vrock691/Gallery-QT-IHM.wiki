@@ -34,22 +34,22 @@
 - [ ] `refreshModel()`
   - [ ] `Gallery.openTab(currentTabId)`
 
-- [ ] `openTab(tabId)` (private)
-  - [ ] *temp : affiche toutes les images, sans ordre particulier.*
+- [x] `openTab(tabId)` (private)
+  - [x] *temp : affiche toutes les images, sans ordre particulier.*
   - Reset des `imageCell` présentes (uniquement si besoin).
   - Création de la liste d'`ImageModel` selon les règles de l'onglet.
   - Affichage des `imageCell`.
 
 ## `Inspector`
-- [ ] `setSlected(ImageModel)`
-  - [ ] Affiche les informations du modèle.
+- [x] `setSlected(ImageModel)`
+  - [x] Affiche les informations du modèle.
 
 - [ ] `onModelChanged`
   - [ ] `MainWindow` : `Gallery.refreshModel()`
   - [ ] `MainWindow` : `SerialisationService.serializeImageModel(imageModel)`
 
-- [ ] `refreshModel()`
-  - [ ] Actualise les informations du modèle.
+- [x] `refreshModel()`
+  - [x] Actualise les informations du modèle.
 
 ## `ImageViewer`
 - `onRequestForward`
@@ -62,24 +62,24 @@
   - Affichage de l'image
 
 ## `SerialisationService`
-  - [ ] `serializeImageModel(ImageModel imageModel)`
-  - [ ] Serialisation de la classe, et enregistrement dans le dossier de configuration
+  - [x] `serializeImageModel(ImageModel imageModel)`
+  - [x] Serialisation de la classe, et enregistrement dans le dossier de configuration
 
 - `serializeTabModel(TabModel tabModel)`
   - [ ] `serializeTabModel(TabModel tabModel)`
   - [ ] Serialisation de la classe, et enregistrement dans le dossier de configuration
 
 - `deserializeImageModels()`
-  - [ ] Déserialisation des imageModels enregistrés dans le dossier de configuration et renvoi d'un vecteur d'imageModel
+  - [x] Déserialisation des imageModels enregistrés dans le dossier de configuration et renvoi d'un vecteur d'imageModel
 
 - `deserializeTabModels()`
   - [ ] Déserialisation des tabModels enregistrés dans le dossier de configuration et renvoi d'un vecteur de TabModel
 
 ## `IndexationService`
-- [ ] `indexFiles(string path)`
-  - [ ] Récupère récursivement toutes les images dans le dossier `path`.
+- [x] `indexFiles(string path)`
+  - [x] Récupère récursivement toutes les images dans le dossier `path`.
   - (*faire un cache ?*).
-  - [ ] Retourne des modèles pour ces images.
+  - [x] Retourne des modèles pour ces images.
 
 # Services
 
