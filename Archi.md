@@ -21,10 +21,18 @@
     - [ ] Ajoute un onglet vide s'il n'y en a pas.
   - [ ] `Gallery.openTab(0)`.
 
-- [ ] `onRequestSelect` args: `(ImageModel imageModel)`
+- [ ] `onRequestSelect` args: `(ImageModel* imageModel)`
   - [ ] `MainWindow` : Met à jour `_selected`.
-  - [ ] `MainWindow` : `Gallery.setSlected(ImageModel imageModel)`.
-  - [ ] `MainWindow` : `Inspector.setSlected(ImageModel imageModel)`.
+  - [ ] `MainWindow` : `Gallery.setSlected(ImageModel* imageModel)`.
+  - [ ] `MainWindow` : `Inspector.setSlected(ImageModel* imageModel)`.
+
+- [ ] `onRequestSetCurrentTab` args: `(TabModel* tabModel)`
+  - [ ] `MainWindow` : Met à jour `_currentTab`.
+  - [ ] `MainWindow` : `Gallery.setCurrentTab(TabModel* imageModel)`.
+  - [ ] `MainWindow` : `Inspector.setCurrentTab(TabModel* tabModel)`.
+
+- [ ] `Gallery.setCurrentTab(TabModel* imageModel)`
+  - [ ] `Gallery.openTab(currentTabId)`
 
 - `onRequestOpen`
   - ...
@@ -42,10 +50,10 @@
   - [ ] Mettre le style selected sur l'imageCell correspondante.
 
 ## `Inspector`
-- [x] `setSelected(ImageModel)`
+- [x] `setSelected(ImageModel*)`
   - [x] Affiche les informations du modèle.
 
-- [ ] `setSelected(TabModel)`
+- [ ] `setCurrentTab(TabModel*)`
   - [ ] Affiche les informations du modèle.
 
 - [ ] `onModelChanged`
