@@ -7,20 +7,18 @@
 
 ## `MainWindow`
 - [ ] Lancement de l'application
-  - [ ] Instancie les services.
-  - [ ] `IndexationService.indexFiles()`
-  - `SerialisationService.deserializeImageModels()`
-  - Union des imageModels, en gardant ceux de l'indexation uniquement s'ils n'apparaissent pas parmi ceux de la déserialisation.
   - [ ] Affiche la galerie.
   - [x] Affiche l'inspecteur.
   - [ ] Initialisation du `imageModel` sélectionné : `_selected = nullptr`.
 
 ## `Gallery`
 - Constructeur `Gallery(vector<ImageModel>, vector<TabModel>)`
-  - (*Affichage du progès de l'indexation ?*).
+  - [ ] `IndexationService.indexFiles()`
+  - `SerialisationService.deserializeImageModels()`
+  - Union des imageModels, en gardant ceux de l'indexation uniquement s'ils n'apparaissent pas parmi ceux de la déserialisation.
   - `SerialisationService.deserializeTabModels()`
   - Ajout de TabManager.
-      - [ ] Ajoute un onglet vide s'il n'y en a pas.
+    - [ ] Ajoute un onglet vide s'il n'y en a pas.
   - [ ] `Gallery.openTab(0)`.
 
 - [ ] `onRequestSelect` args: `(ImageModel imageModel)`
@@ -47,9 +45,11 @@
 - [x] `setSelected(ImageModel)`
   - [x] Affiche les informations du modèle.
 
+- [ ] `setSelected(TabModel)`
+  - [ ] Affiche les informations du modèle.
+
 - [ ] `onModelChanged`
   - [ ] `MainWindow` : `Gallery.refreshModel()`
-  - [ ] `MainWindow` : `SerialisationService.serializeImageModel(imageModel)`
 
 - [x] `refreshModel()`
   - [x] Actualise les informations du modèle.
