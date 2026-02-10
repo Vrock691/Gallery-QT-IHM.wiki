@@ -14,7 +14,7 @@
   - Union des imageModels, en gardant ceux de l'indexation uniquement s'ils n'apparaissent pas parmi ceux de la déserialisation.
   - [ ] Ajoute un onglet vide s'il n'y en a pas.
   - [ ] Affiche la galerie.
-  - [ ] Affiche l'inspecteur.
+  - [x] Affiche l'inspecteur.
   - [ ] Initialisation du `imageModel` sélectionné : `_selected = nullptr`.
 
 ## `Gallery`
