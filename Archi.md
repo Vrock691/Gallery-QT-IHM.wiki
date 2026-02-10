@@ -21,10 +21,10 @@
     - [ ] Ajoute un onglet vide s'il n'y en a pas.
   - [ ] `Gallery.openTab(0)`.
 
-- [ ] `onRequestSelect` args: `(ImageModel* imageModel)`
-  - [ ] `MainWindow` : Met à jour `_selected`.
-  - [ ] `MainWindow` : `Gallery.setSlected(ImageModel* imageModel)`.
-  - [ ] `MainWindow` : `Inspector.setSlected(ImageModel* imageModel)`.
+- [x] `onRequestSelect` args: `(ImageModel* imageModel)`
+  - [x] `MainWindow` : Met à jour `_selected`.
+  - [x] `MainWindow` : `Gallery.setSlected(ImageModel* imageModel)`.
+  - [x] `MainWindow` : `Inspector.setSlected(ImageModel* imageModel)`.
 
 - [ ] `onRequestSetCurrentTab` args: `(TabModel* tabModel)`
   - [ ] `MainWindow` : Met à jour `_currentTab`.
