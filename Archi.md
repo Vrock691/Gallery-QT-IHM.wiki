@@ -62,17 +62,18 @@
   - Affichage de l'image
 
 ## `SerialisationService`
-- [ ] `serializeImageModel(ImageModel imageModel)`
-  - [ ] Serialisation de la classe.
+  - [ ] `serializeImageModel(ImageModel imageModel)`
+  - [ ] Serialisation de la classe, et enregistrement dans le dossier de configuration
 
 - `serializeTabModel(TabModel tabModel)`
-  - ...
+  - [ ] `serializeTabModel(TabModel tabModel)`
+  - [ ] Serialisation de la classe, et enregistrement dans le dossier de configuration
 
 - `deserializeImageModels()`
-  - ...
+  - [ ] Déserialisation des imageModels enregistrés dans le dossier de configuration et renvoi d'un vecteur d'imageModel
 
 - `deserializeTabModels()`
-  - ...
+  - [ ] Déserialisation des tabModels enregistrés dans le dossier de configuration et renvoi d'un vecteur de TabModel
 
 ## `IndexationService`
 - [ ] `indexFiles(string path)`
