@@ -10,9 +10,7 @@
   - [ ] Instancie les services.
   - [ ] `IndexationService.indexFiles()`
   - `SerialisationService.deserializeImageModels()`
-  - `SerialisationService.deserializeTabModels()`
   - Union des imageModels, en gardant ceux de l'indexation uniquement s'ils n'apparaissent pas parmi ceux de la déserialisation.
-  - [ ] Ajoute un onglet vide s'il n'y en a pas.
   - [ ] Affiche la galerie.
   - [x] Affiche l'inspecteur.
   - [ ] Initialisation du `imageModel` sélectionné : `_selected = nullptr`.
@@ -20,7 +18,9 @@
 ## `Gallery`
 - Constructeur `Gallery(vector<ImageModel>, vector<TabModel>)`
   - (*Affichage du progès de l'indexation ?*).
-  - Ajout des onglets.
+  - `SerialisationService.deserializeTabModels()`
+  - Ajout de TabManager.
+      - [ ] Ajoute un onglet vide s'il n'y en a pas.
   - [ ] `Gallery.openTab(0)`.
 
 - [ ] `onRequestSelect` args: `(ImageModel imageModel)`
